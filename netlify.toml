@@ -51,3 +51,17 @@
   for = "/fonts/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# Ferramentas internas que ficam em site/ mas nao devem ser servidas.
+# O build.py monta a galeria; test/ sao os testes automaticos.
+[[redirects]]
+  from = "/build.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/test/*"
+  to = "/404.html"
+  status = 404
+  force = true
