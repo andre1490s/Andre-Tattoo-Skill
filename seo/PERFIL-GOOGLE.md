@@ -112,3 +112,11 @@ Dados lidos no mesmo dia: 232 avaliações (5,0), 35 de 36 respondidas nos últi
 Aparições no Google: 224 (jun) → 713 (nov). Cliques no site: 17 (jun), 0 (set e out), 7 (nov).
 Buscas que trazem gente: "tatuagem", "andre", "tatuador vila matilde", "tatuador zl sp".
 Sinais de público errado: buscas por "piercing" e "old school".
+- Avaliação da Luiza Isabella (fev/2025, só estrelas) respondida: agora 36 de 36
+- Post 1 publicado: realismo preto e cinza, botão "Saiba mais" → /realismo-preto-e-cinza, imagem og.png
+- Serviços: saíram old school, mandala e geométrica (puxavam busca de público errado);
+  entraram os 8 serviços com nome próprio do kit. Total: 25 serviços.
+
+Próximos posts (seção 4): semana 2 retrato, semana 3 cobertura, semana 4 orçamento.
+Para post com foto de tatuagem é preciso uma versão JPG/PNG pública da foto
+(as do site são WebP); dá para incluir em `site/img/` na próxima publicação.
