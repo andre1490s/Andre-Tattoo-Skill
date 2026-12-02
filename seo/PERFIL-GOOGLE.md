@@ -98,3 +98,17 @@ faz isso no seu tom. Resposta do dono é sinal de perfil ativo para o Google.
 - **Site**: `https://andretattoo.com.br/`
 - **Nome**: mantenha **Studio Andre Tattoo**. Trocar nome de perfil com 230 avaliações
   pode cair em revisão manual do Google; o site já declara as três grafias.
+
+---
+
+## Registro de alterações feitas no perfil
+
+**02/12/2026** (via conector, aprovado pelo André):
+- Descrição: estava só "." → texto da seção 1 deste kit
+- Horário: seg-sáb 8h-18h e dom 10h-17h → **todos os dias 9h-22h**, igual ao site e ao manual
+- TikTok: `@andretattooo` → `@andretattoo.ink`
+
+Dados lidos no mesmo dia: 232 avaliações (5,0), 35 de 36 respondidas nos últimos 2 anos.
+Aparições no Google: 224 (jun) → 713 (nov). Cliques no site: 17 (jun), 0 (set e out), 7 (nov).
+Buscas que trazem gente: "tatuagem", "andre", "tatuador vila matilde", "tatuador zl sp".
+Sinais de público errado: buscas por "piercing" e "old school".
