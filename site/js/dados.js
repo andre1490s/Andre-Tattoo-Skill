@@ -80,7 +80,7 @@ window.DADOS = {
   ------------------------------------- */
   google: {
     nota: "5,0",
-    total: "230",                       // vazio não mostra a contagem
+    total: "232",                       // vazio não mostra a contagem
                                         // conferido no Perfil da Empresa em 08/11/2026.
                                         // Este número é escrito à mão: reveja de vez em
                                         // quando, ou deixe vazio para não envelhecer.
