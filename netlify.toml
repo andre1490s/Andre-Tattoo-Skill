@@ -65,3 +65,11 @@
   to = "/404.html"
   status = 404
   force = true
+
+# Copias em JPG das fotos, so para os posts do Perfil da Empresa no Google
+# (que nao aceita WebP). Nao devem competir no Google Imagens com as originais.
+[[headers]]
+  for = "/img/post/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    Cache-Control = "public, max-age=2592000"
