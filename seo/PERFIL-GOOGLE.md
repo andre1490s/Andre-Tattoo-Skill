@@ -120,3 +120,6 @@ Sinais de público errado: buscas por "piercing" e "old school".
 Próximos posts (seção 4): semana 2 retrato, semana 3 cobertura, semana 4 orçamento.
 Para post com foto de tatuagem é preciso uma versão JPG/PNG pública da foto
 (as do site são WebP); dá para incluir em `site/img/` na próxima publicação.
+- **03/12/2026**: site publicado com fotos JPG em `/img/post/` (noindex). Post 2 publicado:
+  retrato, com foto `retrato-oculos.jpg`, botão → /tatuagem-retrato-realista.
+  Fotos JPG disponíveis para os próximos: leao, justica, samurai, cigana, poseidon.
