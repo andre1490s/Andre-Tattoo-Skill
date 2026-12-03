@@ -112,9 +112,9 @@ Links de sites de verdade, do seu ramo ou da sua região:
 | Plataforma | Feito? | Data | Observação |
 |---|---|---|---|
 | Bing Places | ☐ | | |
-| Apple Business Connect | ☐ | | |
+| Apple Business Connect | ◐ conta criada | 04/12/2026 | falta reivindicar o local e verificar |
 | Bio do Instagram → site | ☐ | | |
-| Bio do TikTok → site | ☐ | | |
+| Bio do TikTok → site | ✅ | 04/12/2026 | |
 | Facebook conferido | ☐ | | |
 | Waze | ☐ | | |
 | Tattoodo | ☐ | | |
