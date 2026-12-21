@@ -177,6 +177,8 @@ window.DADOS = {
      ordem da galeria: as primeiras são as que mais aparecem.
   ------------------------------------- */
   trabalhos: [
+    { img:"leao-cruz-antebraco", cap:"Realismo · Leão", alt:"Leão em realismo preto e cinza no antebraço" },
+    { img:"estatua-grega-antebraco", cap:"Realismo · Athena", alt:"Athena em realismo preto e cinza no antebraço" },
     { img:"justica",  cap:"Realismo · Dama da Justiça", alt:"Dama da Justiça com balança e espada, em realismo preto e cinza no antebraço" },
     { img:"retrato-oculos", cap:"Realismo · Retrato",   alt:"Retrato masculino de óculos em realismo preto e cinza, com respingos de tinta, na panturrilha" },
     { img:"poseidon", cap:"Realismo · Poseidon",       alt:"Rosto de Poseidon com tridente e grega, em realismo preto e cinza no antebraço" },

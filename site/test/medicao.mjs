@@ -97,7 +97,9 @@ console.log('\n1) CODIGOS VAZIOS: o site nao pode baixar nem enviar nada');
 
   // o site tem que continuar inteiro
   const g = await pg.locator('.work').count();
-  g === 12 ? ok('galeria montou as 12 pecas') : mal('galeria com ' + g + ' pecas');
+  // conta as pecas direto do dados.js: foto nova no portfolio nao quebra o teste
+  const esperado = (fs.readFileSync(path.join(RAIZ, 'js/dados.js'), 'utf8').match(/\{ ?img:"/g) || []).length;
+  g === esperado ? ok('galeria montou as ' + g + ' pecas') : mal('galeria com ' + g + ' pecas, esperado ' + esperado);
   const f = await pg.locator('#form').count();
   f === 1 ? ok('formulario presente') : mal('formulario sumiu');
 
